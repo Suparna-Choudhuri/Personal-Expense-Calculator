@@ -1,2 +1,14 @@
-# Personal-Expense-Calculator
-A simple menu-driven program to track monthly budget, expenses, catagory-wise summary and savings.
+Personal-expense-Calculator
+A simple menu-driven Python Program to track
+Monthly budget, daily expenses, category-wise
+Summary and savings.
+Feachers
+•	Add Monthly Budget & Expense
+•	View All Expenses
+•	Category-wise Summary
+•	Monthly Summary – Total Budget, Expense & Balance
+•	Data saved using CSV File
+How to Run
+Python  suparna.py
+
+
