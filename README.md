@@ -8,11 +8,11 @@ Summary and savings.
 
 ## Feachers
 
-- •	Add Monthly Budget & Expense
-- •	View All Expenses
-- •	Category-wise Summary
-- •	Monthly Summary – Total Budget, Expense & Balance
-- •	Data saved using CSV File
+- 	Add Monthly Budget & Expense
+- 	View All Expenses
+- 	Category-wise Summary
+- 	Monthly Summary – Total Budget, Expense & Balance
+- •Data saved using CSV File
 
 ## How to Run
 Python  suparna.py
